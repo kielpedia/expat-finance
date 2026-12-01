@@ -1,7 +1,7 @@
 # Household Finance, self-hosted. This image only opens behind a reverse proxy that does the login and sends
 # FINAPP_PROXY_SECRET in the X-Finapp-Proxy-Secret header; see "Self-hosting" in the README.
 # On a desktop, use run.bat / run.sh instead.
-FROM python:3.13-slim
+FROM python:3.15-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
